@@ -218,8 +218,8 @@ EOF
 
 # # istorex首页插件:
 cat >> .config <<EOF
-CONFIG_PACKAGE_luci-app-istorex=y
-CONFIG_PACKAGE_luci-app-quickstart=y
+CONFIG_PACKAGE_luci-app-istorex=n
+CONFIG_PACKAGE_luci-app-quickstart=n
 EOF
 
 # ShadowsocksR插件:
