@@ -214,6 +214,8 @@ CONFIG_PACKAGE_luci-app-poweroff=y #关机（增加关机功能）
 # CONFIG_PACKAGE_luci-app-autotimeset=y #定时重启系统，网络
 # CONFIG_PACKAGE_luci-app-ddnsto=y #小宝开发的DDNS.to内网穿透
 # CONFIG_PACKAGE_ddnsto=y #DDNS.to内网穿透软件包
+# CONFIG_PACKAGE_luci-app-quickfile=y #quickfile文件管理器
+CONFIG_PACKAGE_luci-app-run=y #上传并运行脚本和安装包
 EOF
 
 # # istorex首页插件:
