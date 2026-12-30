@@ -301,6 +301,7 @@ CONFIG_PACKAGE_iptables-mod-conntrack-extra=y
 
 # LuCI主题:
 CONFIG_PACKAGE_luci-theme-argon=y
+CONFIG_PACKAGE_luci-theme-carbon=y
 
 # 主题 luci-theme-maofan
 CONFIG_PACKAGE_maofan-data=y

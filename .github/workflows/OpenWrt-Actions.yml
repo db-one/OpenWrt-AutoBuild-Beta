@@ -77,8 +77,6 @@ jobs:
           # 定时触发编译全部
           if [ "${{ github.event_name }}" = "schedule" ]; then
             MODELS=(
-              Lean_x86_64
-              Lean_x86_64_Long
               immortalwrt_x86_64
               immortalwrt_ax6600
             )

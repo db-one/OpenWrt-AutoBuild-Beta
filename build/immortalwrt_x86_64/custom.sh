@@ -293,6 +293,7 @@ EOF
 # LuCI主题:
 cat >> .config <<EOF
 CONFIG_PACKAGE_luci-theme-argon=y
+CONFIG_PACKAGE_luci-theme-carbon=y
 CONFIG_PACKAGE_luci-theme-edge=n
 
 # 主题 luci-theme-maofan
